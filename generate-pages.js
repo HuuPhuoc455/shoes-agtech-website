@@ -55,6 +55,20 @@ function header(title, subtitle) {
     technology: "ROBOT",
     editorial: "AGTECH"
   };
+  const heroPhotos = {
+    careers: {
+      src: "../assets/images/about_team.jpg",
+      alt: "Đội ngũ SHOES AGTECH tại lễ trao giải AiViet Innovation Award 2024"
+    },
+    investor: {
+      src: "../assets/images/field.jpg",
+      alt: "Robot Airboots hoạt động trên ruộng nước"
+    }
+  };
+  const heroPhoto = heroPhotos[theme];
+  const heroVisual = heroPhoto
+    ? `<figure class="inner-hero-photo"><img src="${heroPhoto.src}" alt="${heroPhoto.alt}" fetchpriority="high" decoding="async"></figure>`
+    : "";
   return `<!doctype html>
 <html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${escapeHtml(decode(title))} | SHOES AGTECH</title>
@@ -65,7 +79,7 @@ function header(title, subtitle) {
 <button class="menu-button" type="button" aria-expanded="false" aria-label="Mở menu"><span></span><span></span><span></span></button>
 <div class="nav-links"><a href="../about-us/index.html">Giới thiệu</a><div class="nav-dropdown"><a href="../s30-robot-nong-nghiep/index.html">Sản phẩm <span>⌄</span></a><div class="nav-dropdown-menu"><a href="../s30-robot-nong-nghiep/index.html">S30 – Robot nông nghiệp</a><a href="../s10s/index.html">S16-S – Robot nuôi tôm</a></div></div><a href="../index.html#applications">Ứng dụng</a><a href="../index.html#awards">Giải thưởng</a><a href="../tin-tuc/index.html">Tin tức</a></div>
 <a class="nav-cta" href="../contact/index.html">Liên hệ tư vấn <span>↗</span></a></nav></header>
-<main><section class="inner-hero" data-theme="${theme}" data-word="${heroWords[theme]}"><div class="container inner-hero-grid reveal"><div><p class="section-kicker">SHOES AGTECH</p><h1>${escapeHtml(decode(title))}</h1>${subtitle ? `<p>${escapeHtml(decode(subtitle))}</p>` : ""}</div></div></section>`;
+<main><section class="inner-hero" data-theme="${theme}" data-word="${heroWords[theme]}">${heroVisual}<div class="container inner-hero-grid reveal"><div><p class="section-kicker">SHOES AGTECH</p><h1>${escapeHtml(decode(title))}</h1>${subtitle ? `<p>${escapeHtml(decode(subtitle))}</p>` : ""}</div></div></section>`;
 }
 
 const footer = `</main><footer class="footer"><div class="container footer-grid"><div class="footer-brand"><img src="../assets/images/logo.webp" alt="SHOES AGTECH"><p>Giải pháp cơ giới hóa và nông nghiệp thông minh “Make in Vietnam”.</p></div><div><h3>Sản phẩm</h3><a href="../s30-robot-nong-nghiep/index.html">Airboots S30</a><a href="../s10s/index.html">Airboots S16-S</a></div><div><h3>Liên kết</h3><a href="../about-us/index.html">Giới thiệu</a><a href="../tin-tuc/index.html">Tin tức</a></div><div><h3>Liên hệ</h3><a href="tel:0946488846">0946488846</a><a href="mailto:shoes.jsc@gmail.com">shoes.jsc@gmail.com</a><p>A9 Thuận Phát, Lê Thị Chợ, P. Phú Nhuận, TP.HCM</p></div></div><div class="container footer-bottom"><span>© 2026 SHOES AGTECH</span><div><a href="../index.html">Trang chủ</a><a href="https://www.youtube.com/@ShoesAgtech">YouTube</a></div></div></footer><script src="../script.js"></script></body></html>`;
