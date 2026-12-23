@@ -57,8 +57,8 @@ function header(title, subtitle) {
   };
   const heroPhotos = {
     news: {
-      src: "../assets/images/home-news-4-hq.jpg",
-      alt: "SHOES AGTECH nhận giải tại Mekong Startup Forum 2024"
+      src: "../assets/images/home-news-5-hq.jpg",
+      alt: "Đội ngũ SHOES AGTECH tại lễ công bố giải thưởng khởi nghiệp"
     },
     careers: {
       src: "../assets/images/about_team.jpg",
